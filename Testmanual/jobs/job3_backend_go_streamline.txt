@@ -1,0 +1,23 @@
+Streamline Logistics is hiring a Backend Engineer (Go) for our Pune office.
+
+We build the routing platform that moves 50,000 parcels a day across India. Engineers here own services end to end, from design to on-call.
+
+Responsibilities:
+- Build high-throughput microservices in Go.
+- Design event-driven systems using Kafka.
+- Own PostgreSQL schemas and performance tuning.
+- Run services on Kubernetes in production.
+
+Required qualifications:
+- 3+ years of backend development experience
+- Strong experience with Go (Golang)
+- Experience with gRPC
+- Experience with Apache Kafka
+- Experience with PostgreSQL
+- Experience running services on Kubernetes
+
+Preferred:
+- Experience with Redis
+- Experience with Prometheus and Grafana
+
+We offer relocation support, a learning budget and a flexible work schedule.

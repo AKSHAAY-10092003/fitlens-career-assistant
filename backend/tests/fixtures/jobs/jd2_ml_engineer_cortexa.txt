@@ -1,0 +1,20 @@
+Cortexa AI - Machine Learning Engineer (Remote, India)
+
+Cortexa builds forecasting products for supply-chain teams. You will join a small team that ships ML models into production.
+
+Responsibilities
+- Build, evaluate and deploy regression and classification models.
+- Package models as services and deploy them with Docker.
+- Monitor model performance in production.
+
+You must have
+- 2+ years of professional experience with Python
+- Solid understanding of linear regression and logistic regression
+- Hands-on experience with scikit-learn
+- Experience deploying models with Docker
+
+Preferred
+- Experience with TensorFlow or PyTorch
+- Experience with MLOps tools such as MLflow
+
+Benefits: remote-first, flexible hours, annual offsite.

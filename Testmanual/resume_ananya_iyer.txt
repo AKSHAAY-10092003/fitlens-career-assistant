@@ -1,0 +1,37 @@
+ANANYA IYER
+AI Engineer | Chennai, India | ananya.iyer.dev@example.com | +91 98000 22222 | github.com/ananya-builds
+
+SUMMARY
+AI engineer with 2+ years of experience building LLM-powered applications and backend services in Python. Comfortable taking a feature from prototype to production on cloud infrastructure.
+
+SKILLS
+Python, SQL, Machine Learning, NLP, LLMs, Prompt Engineering, FastAPI, Docker, K8s, Azure, Redis, Git
+
+EXPERIENCE
+AI Engineer, Lumen Health Tech, Chennai
+Jul 2024 - Present
+- Built a retrieval-augmented generation (RAG) assistant that answers clinicians' questions from 12,000 internal policy documents, using the OpenAI API and ChromaDB.
+- Designed FastAPI services for document ingestion and chat, deployed as Docker containers on Azure.
+- Cut average answer latency from 6s to 2.1s with response caching and smaller context windows.
+- Added evaluation scripts that score answer faithfulness on a fixed question set before each release.
+- Stored chat history and audit logs in Postgres.
+
+Machine Learning Intern, Insight Retail Analytics, Bengaluru
+Jan 2024 - Jun 2024
+- Trained churn prediction models on customer data and presented results to the product team.
+- Wrote SQL queries to prepare training datasets.
+
+PROJECTS
+Resume Screener Bot
+- Python app that ranks resumes against a job description using embeddings and LangChain; Streamlit front end.
+- Set up a CI pipeline with GitHub Actions that runs unit tests on every pull request.
+
+Support Ticket Classifier
+- NLP model that routes customer support tickets into 8 categories with 91% accuracy; served through a FastAPI endpoint.
+
+EDUCATION
+B.Tech, Information Technology, SRM Institute of Science and Technology, 2020 - 2024, CGPA 8.7
+
+CERTIFICATIONS
+Microsoft Certified: Azure Fundamentals (AZ-900), 2024
+DeepLearning.AI - Building Systems with the ChatGPT API, 2024

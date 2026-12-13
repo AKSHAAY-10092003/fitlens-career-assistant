@@ -1,0 +1,32 @@
+About NimbusData
+NimbusData is a fast-growing analytics company helping 300+ retailers make sense of their data. We are proud of our culture of ownership, curiosity and kindness. Our offices in Bengaluru and Singapore host monthly hackathons and team lunches.
+
+Role: Data Engineer
+Location: Bengaluru (hybrid)
+Experience: 3+ years
+
+What you will do
+- Design, build and operate batch and streaming data pipelines.
+- Own our data lake on AWS and keep data quality high.
+- Build internal REST APIs that expose curated datasets to product teams.
+- Work with analysts to model data for reporting.
+
+Requirements
+- 3+ years of experience in data engineering or backend development
+- Strong Python and SQL
+- Hands-on experience with AWS Glue
+- Experience with Apache Spark
+- Experience with PostgreSQL
+- Experience building REST APIs with FastAPI or Flask
+
+Nice to have
+- Kubernetes
+- Apache Airflow
+- Terraform
+
+What we offer
+- Competitive salary and ESOPs
+- Health insurance for you and your family
+- Learning budget of INR 50,000 per year
+
+NimbusData is an equal opportunity employer. We celebrate diversity and do not discriminate on the basis of race, religion, gender or disability. To apply, send your CV to careers@nimbusdata.example.com.

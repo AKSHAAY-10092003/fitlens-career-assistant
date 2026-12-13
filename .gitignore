@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node / build output
+node_modules/
+frontend/dist/
+
+# App data (resumes, jobs, chats, logs) and test run folders
+backend/data/
+backend/tests/.*/
+backend/tests/.*.jsonl
+
+# Not part of the project
+Assignment - AI FDE.docx

@@ -1,0 +1,16 @@
+Pixelwave - Senior Frontend Engineer
+Location: Mumbai (on-site)
+
+We are looking for a frontend engineer to lead our customer-facing web app.
+
+Requirements
+- 2+ years of professional experience building web applications
+- Expert knowledge of React and TypeScript
+- Strong CSS skills, including responsive design
+- Experience with web performance optimisation
+
+Good to have
+- Experience with Next.js
+- Experience working with designers in Figma
+
+Perks: free lunch, gym membership, MacBook Pro.

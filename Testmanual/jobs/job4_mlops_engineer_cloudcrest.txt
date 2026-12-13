@@ -1,0 +1,26 @@
+CloudCrest Analytics - MLOps Engineer (Remote, India)
+
+About us: CloudCrest helps hospitals predict bed demand using machine learning. Our platform runs fully on Microsoft Azure.
+
+The role
+You will own the path from a trained model to a reliable production service.
+
+Key responsibilities
+- Build training and deployment pipelines for ML models.
+- Package models as containers and deploy them on Azure.
+- Set up monitoring for data drift and model performance.
+- Automate infrastructure.
+
+Requirements
+- 2+ years of experience in ML engineering, MLOps or DevOps
+- Experience with Azure Machine Learning
+- Experience with Docker
+- Experience building CI/CD pipelines (GitHub Actions or Azure DevOps)
+- Experience with MLflow for experiment tracking
+- Infrastructure as code with Terraform
+
+Nice to have
+- Azure Functions
+- Experience in healthcare
+
+Compensation: competitive, with yearly bonus. CloudCrest is proud to be an equal opportunity employer.

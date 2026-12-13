@@ -1,0 +1,5 @@
+Role 1 - Android Developer, AppNest (Bengaluru)
+Requirements: 2+ years of Kotlin, Jetpack Compose, REST APIs. Build and ship features for our shopping app used by 3 million people.
+
+Role 2 - HR Business Partner, AppNest (Bengaluru)
+Requirements: 5+ years in HR, experience with performance reviews, employee relations and hiring for tech teams. Partner with engineering leaders on people strategy.

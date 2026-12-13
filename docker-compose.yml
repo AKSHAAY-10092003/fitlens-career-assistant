@@ -1,0 +1,13 @@
+services:
+  fitlens:
+    build: .
+    image: fitlens:latest
+    ports:
+      - "8000:8000"
+    env_file: .env
+    volumes:
+      - fitlens-data:/app/data   # resume, jobs, chats and logs survive restarts
+    restart: unless-stopped
+
+volumes:
+  fitlens-data:

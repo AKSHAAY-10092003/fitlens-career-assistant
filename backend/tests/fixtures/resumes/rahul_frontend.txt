@@ -1,0 +1,22 @@
+RAHUL VERMA
+Frontend Developer | Hyderabad, India | rahul.verma.ui@example.com
+
+SUMMARY
+Frontend developer focused on fast, accessible web apps with React and TypeScript.
+
+SKILLS
+JavaScript, TypeScript, React, HTML, CSS, Tailwind CSS, Git, Figma
+
+EXPERIENCE
+Frontend Developer, Pixel Forge Studio, Hyderabad
+Jul 2025 - Present
+- Built reusable React and TypeScript component library used across 4 client products.
+- Improved Lighthouse performance score from 62 to 94 by code-splitting and image optimisation.
+- Worked with designers in Figma to implement responsive layouts with Tailwind CSS.
+
+PROJECTS
+Recipe Finder
+- React single-page app that searches a public recipe API; built with Vite and deployed on Netlify.
+
+EDUCATION
+B.Sc, Computer Science, Osmania University, 2022 - 2025

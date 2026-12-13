@@ -1,0 +1,12 @@
+# Keep the build context small and never ship secrets or local data
+.git
+**/.env
+**/node_modules
+**/.venv
+**/__pycache__
+**/*.pyc
+frontend/dist
+backend/data
+backend/tests
+Testmanual
+*.docx

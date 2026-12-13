@@ -1,0 +1,22 @@
+FinEdge Payments - Data Scientist
+Mumbai (hybrid, 3 days in office)
+
+FinEdge processes over 2 million UPI transactions a day for small merchants. Our data science team builds the models that keep payments fast and safe.
+
+What you'll do
+- Build fraud detection and credit risk models.
+- Design and analyse A/B tests for product experiments.
+- Build dashboards that track model performance for business teams.
+
+Must have
+- 3+ years of experience as a data scientist or ML engineer
+- Strong Python and SQL
+- Hands-on experience with scikit-learn and XGBoost
+- Solid grounding in statistics and A/B testing
+- Experience building dashboards in Tableau or Power BI
+
+Good to have
+- Experience in fintech or payments
+- Experience with Apache Spark
+
+Perks: health insurance, gym membership, quarterly team outings.

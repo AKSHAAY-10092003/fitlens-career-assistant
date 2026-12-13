@@ -1,0 +1,34 @@
+NovaMind Labs is building AI copilots for insurance companies. Backed by top-tier investors, we have grown from 10 to 60 people in two years and were named one of India's most exciting AI startups of 2026.
+
+Position: Generative AI Engineer
+Location: Bengaluru or Remote (India)
+Experience: 2+ years
+
+About the role
+You will design, build and ship LLM features used by thousands of insurance agents every day.
+
+Responsibilities
+- Build retrieval-augmented generation (RAG) pipelines over large document collections.
+- Develop and maintain Python backend services that expose AI features through REST APIs.
+- Evaluate model quality and reduce hallucinations.
+- Work with product managers to turn customer problems into AI features.
+
+Requirements
+- 2+ years of experience building software in Python
+- Hands-on experience with LLM APIs (OpenAI, Anthropic or Gemini)
+- Experience building RAG systems
+- Experience with vector databases such as Pinecone or Weaviate
+- Experience building REST APIs with FastAPI
+- Experience with Docker
+
+Nice to have
+- Experience with LangChain or LlamaIndex
+- Experience evaluating LLM output quality
+- Kubernetes
+
+Benefits
+- Top-of-market salary and ESOPs
+- Unlimited leave policy and a home-office budget
+- Annual company retreat in Goa
+
+NovaMind Labs is an equal opportunity employer. Please apply via our careers page.

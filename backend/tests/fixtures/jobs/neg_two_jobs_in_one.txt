@@ -1,0 +1,7 @@
+JOB 1: Backend Engineer at Alpha Payments (Pune)
+Requirements: 3+ years Java, Spring Boot, Kafka, MySQL. Build payment microservices and own on-call rotation.
+
+-----
+
+JOB 2: Marketing Manager at Bloom Cosmetics (Delhi)
+Requirements: 5+ years in brand marketing, experience running Instagram campaigns, strong copywriting, budget ownership of INR 2 crore. Lead a team of 4 marketers.
